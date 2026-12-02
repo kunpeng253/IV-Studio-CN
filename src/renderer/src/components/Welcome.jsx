@@ -330,23 +330,23 @@ export default function Welcome({ onClose, go, notify, first }) {
           {/* how far along: fills step by step (and page by page within a step) */}
           <span className="welcome-foot-fill" aria-hidden="true" />
           <span className="mono small dim">
-            Step {at + 1} of {STEPS.length}
-            {pages.length > 1 && ` · page ${part + 1} of ${pages.length}`}
+            第 {at + 1} 步，共 {STEPS.length} 步
+            {pages.length > 1 && ` · 第 ${part + 1} 页，共 ${pages.length} 页`}
           </span>
           <div className="welcome-foot-btns">
             {(at > 0 || part > 0) && (
               <button className="btn" onClick={back}>
-                ← Back
+                ← 后退
               </button>
             )}
             {step === 'hello' && (
               <button className="btn btn-primary" onClick={next} disabled={!level} title={level ? undefined : 'Pick one first'}>
-                Next →
+                下一步 →
               </button>
             )}
             {step === 'you' && (
               <button className="btn btn-primary" onClick={next}>
-                {lastPart ? 'Check my PC →' : 'Next →'}
+                {lastPart ? '检查我的电脑 →' : '下一步 →'}
               </button>
             )}
             {step !== 'hello' && step !== 'you' && step !== 'done' && (
@@ -356,7 +356,7 @@ export default function Welcome({ onClose, go, notify, first }) {
             )}
             {step === 'done' && !lastPart && (
               <button className="btn btn-primary" onClick={next}>
-                Next →
+                下一步 →
               </button>
             )}
             {step === 'done' && lastPart && (

@@ -14,7 +14,7 @@ IV Studio 是一个在本地运行 MiniMax H3 的 AI 影视工作室：写镜头
 
 ## 这个版本做了什么
 
-- **中文界面**：按钮、菜单、标签、页面标题和常见提示已中文化；长段说明和帮助文字保留英文。
+- **中文界面**：按钮、菜单、标签、页面标题、常见提示和首次引导向导已中文化；长段说明、帮助正文和许可证原文保留英文。
 - **独立应用**：产品名为 `IV Studio CN`，使用独立数据目录 `%APPDATA%\IV Studio CN`，可与官方英文版并存。
 - **关闭官方自动更新**：避免官方新版本覆盖汉化和模型设置。升级方式见下文。
 - **默认连接本机 ComfyUI**：`http://127.0.0.1:8188`，默认 ComfyUI 文件夹 `D:\ComfyUI\ComfyUI`。
@@ -22,6 +22,19 @@ IV Studio 是一个在本地运行 MiniMax H3 的 AI 影视工作室：写镜头
 - **音乐模型**：默认 MiniMax Music 3。
 - **语音**：保留 IV Studio 自带的 VoxCPM2，不接入 Qwen TTS。
 - **视频**：使用 ComfyUI 原生 MiniMax H3 权重；FreeVideo 的 VDN 权重格式不同，不能直接复用。
+
+## 界面截图（原版 vs 中文版）
+
+以下截图使用全新数据目录，未包含任何个人项目或角色。按本分支的汉化范围，按钮、菜单、标签、页面标题和首次引导已中文化；长段说明、帮助正文和许可证原文保留英文。
+
+| 页面 | 原版（英文） | 中文版 |
+| --- | --- | --- |
+| 首次引导 | ![原版首次引导](docs/screenshots/original/06-welcome.png) | ![中文版首次引导](docs/screenshots/zh/06-welcome.png) |
+| 仪表盘 | ![原版仪表盘](docs/screenshots/original/01-dashboard.png) | ![中文版仪表盘](docs/screenshots/zh/01-dashboard.png) |
+| 创建（图片） | ![原版创建页](docs/screenshots/original/02-create-image.png) | ![中文版创建页](docs/screenshots/zh/02-create-image.png) |
+| 工作流 | ![原版工作流](docs/screenshots/original/03-workflows.png) | ![中文版工作流](docs/screenshots/zh/03-workflows.png) |
+| 音乐 | ![原版音乐页](docs/screenshots/original/04-music.png) | ![中文版音乐页](docs/screenshots/zh/04-music.png) |
+| 设置 | ![原版设置页](docs/screenshots/original/05-settings.png) | ![中文版设置页](docs/screenshots/zh/05-settings.png) |
 
 ## 安装
 

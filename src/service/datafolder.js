@@ -92,7 +92,7 @@ export function chooseTarget(picked, { from, defaultDir }) {
     return resolved
   }
   if (!fs.existsSync(resolved) || isEmptyDir(resolved)) return resolved
-  const sub = path.join(resolved, 'IV Studio')
+  const sub = path.join(resolved, 'IV Studio CN')
   if (!fs.existsSync(sub) || isEmptyDir(sub)) return sub
   throw new Error(`${sub} already has files in it. Pick an empty folder.`)
 }

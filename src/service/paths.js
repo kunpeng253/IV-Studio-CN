@@ -7,11 +7,13 @@ import os from 'node:os'
 //   env       IV_STUDIO_DATA names it (tests, and anyone who wants to set it by hand)
 //   portable  a folder called "data" sits next to IV Studio.exe (the portable zip ships with one)
 //   moved     the person moved it in Settings → Data folder; the default folder keeps a small pointer to it
-//   default   %APPDATA%\IV Studio (Windows), ~/Library/Application Support/IV Studio (Mac), ~/.config/IV Studio
+//   default   %APPDATA%\IV Studio CN (Windows), ~/Library/Application Support/IV Studio CN (Mac), ~/.config/IV Studio CN
 // The default folder is also where Electron keeps the window's own files, so the pointer lives there.
 // `missing` is set when the pointer names a folder that isn't there (a drive that isn't plugged in).
 export const POINTER_FILE = 'data-folder.json'
 export const PORTABLE_FOLDER = 'data'
+// IV Studio CN keeps its data apart from the official IV Studio, so both can be installed together.
+export const DATA_DIR_NAME = 'IV Studio CN'
 // Only IV Studio's own binary counts for portable, so a dev copy (electron.exe) or a Node run never does.
 const OWN_EXE = /^(IV Studio|iv-studio)(\.exe)?$/i
 const isDir = (p) => {
@@ -24,9 +26,9 @@ const isDir = (p) => {
 
 export function defaultDataDir({ env = process.env, platform = process.platform } = {}) {
   // a Mac keeps app data in ~/Library/Application Support (where Electron keeps the window's own)
-  if (platform === 'darwin') return path.join(env.HOME || '.', 'Library', 'Application Support', 'IV Studio')
+  if (platform === 'darwin') return path.join(env.HOME || '.', 'Library', 'Application Support', DATA_DIR_NAME)
   const base = env.APPDATA || path.join(env.HOME || '.', '.config')
-  return path.join(base, 'IV Studio')
+  return path.join(base, DATA_DIR_NAME)
 }
 
 export function portableDataDir({ execPath = process.execPath } = {}) {
@@ -183,7 +185,7 @@ export function normalizeComfyUrl(value) {
 export function videosFolderOf(settings, { incognito = false, dataDir: data = '', videos = path.join(os.homedir(), 'Videos') } = {}) {
   if (incognito) return path.join(data, 'videos')
   const v = String(settings?.videosFolder || '').trim()
-  return v && path.isAbsolute(v) ? v : path.join(videos, 'IV Studio')
+  return v && path.isAbsolute(v) ? v : path.join(videos, DATA_DIR_NAME)
 }
 
 export function readSettings(dir = dataDir()) {

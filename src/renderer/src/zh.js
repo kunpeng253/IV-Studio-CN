@@ -532,6 +532,21 @@ const MAP = {
   'Dismiss what’s new': '忽略更新提示',
   'Dismiss (it stays in Settings → Updates)': '忽略（仍可在 设置 → 更新 中查看）',
   'Say a line': '说一句台词',
+  'What do you want to make? A fox crossing a frozen lake at dawn…': '你想做什么？一只狐狸穿过黎明结冰的湖面……',
+  'An idea in plain words becomes H3 previews.': '用几句话描述想法，生成 H3 预览。',
+  'Make or edit a picture with your image models.': '用你的图片模型生成或编辑图片。',
+  'A script becomes shots, takes and a rough cut.': '剧本变成镜头、版本和粗剪。',
+  'Your renders, music and titles on a timeline.': '你的渲染、音乐和标题放在时间线上。',
+  'A song or a score, made on this PC.': '在本机制作的歌曲或配乐。',
+  'Words in a character’s own voice.': '用角色自己的声音说出台词。',
+  "Words in a character's own voice.": '用角色自己的声音说出台词。',
+  'A web address becomes a promo film.': '网址变成宣传片。',
+  'Design and train a recurring actor.': '设计并训练常驻演员。',
+  'Design or train another actor.': '设计或训练另一个演员。',
+  'Nothing made yet. Start with a shot or a picture above.': '还没有作品。从上面的镜头或图片开始。',
+  'Queue': '队列',
+  'idle': '空闲',
+  'READY': '就绪',
   'MAKE ONE WITH': '让',
   'YOUR CHARACTERS': '你的角色',
   'YOUR VOICES': '你的声音',
@@ -571,7 +586,164 @@ const MAP = {
   'Finished videos': '已完成的视频',
   'Back (Alt+Left)': '后退 (Alt+左)',
   'Forward (Alt+Right)': '前进 (Alt+右)',
-  'Hivemind: continue across your IV apps': 'Hivemind：在你的 IV 应用之间继续'
+  'Hivemind: continue across your IV apps': 'Hivemind：在你的 IV 应用之间继续',
+
+  // 首次引导（Welcome 向导）
+  "Welcome": "欢迎",
+  "Make it yours": "个性化设置",
+  "Your way": "你的方式",
+  "Downloads": "下载",
+  "Ready": "就绪",
+  "How much you know": "你的熟悉程度",
+  "Names and colour": "名称与颜色",
+  "What it can do": "它能做什么",
+  "Where things render": "在哪里渲染",
+  "What to get": "需要下载什么",
+  "Off you go": "开始使用",
+  "Welcome to IV Studio": "欢迎使用 IV Studio",
+  "One question first": "先问一个问题",
+  "How much do you know about making AI video and pictures?": "你对制作 AI 视频和图片了解多少？",
+  "There’s no wrong answer. IV Studio sets itself up to match, and you can change it later.": "没有标准答案。IV Studio 会据此调整设置，之后也可以随时更改。",
+  "New to it": "刚接触",
+  "I haven’t made AI video or pictures before.": "我以前没做过 AI 视频或图片。",
+  "Everyday words, fewer choices, and IV Studio picks the settings.": "使用日常用语，选项更少，由 IV Studio 帮你选设置。",
+  "Tried a little": "试过一点",
+  "I’ve used an app or two.": "我用过一两个应用。",
+  "The usual choices, with what IV Studio suggests already picked.": "保留常用选项，并预选 IV Studio 推荐的设置。",
+  "Know it well": "很熟悉",
+  "LoRAs, seeds and samplers are old friends.": "LoRA、种子和采样器都是老朋友。",
+  "Every setting, from the first step.": "从第一步就显示全部设置。",
+  "Skip for now ×": "暂时跳过 ×",
+  "Skip for now": "暂时跳过",
+  "Your name, your helper and your colour": "你的名字、助手和颜色",
+  "You and your helper": "你和你的助手",
+  "IV Studio can work with an AI helper that makes things for you when you ask in plain words. Give it a name if you like; you can skip this.": "IV Studio 可以配合一个 AI 助手工作：你用日常语言提出要求，它来帮你制作。你可以给它起个名字，也可以跳过。",
+  "Your name": "你的名字",
+  "Your helper’s name": "你的助手名称",
+  "The helper runs on an app such as Claude or ChatGPT, on your own plan. You don’t need one to start: a few steps on, IV Studio shows how to add one, or add it later in Settings.": "助手运行在 Claude 或 ChatGPT 等应用上，使用你自己的套餐。开始时不需要助手；几步之后 IV Studio 会告诉你怎么添加，也可以以后在设置里添加。",
+  "Pick a colour": "选择颜色",
+  "For buttons, highlights and the artwork. Red is IV Studio’s own.": "用于按钮、高亮和画面。红色是 IV Studio 的默认色。",
+  "(default)": "（默认）",
+  "Easier to read": "更易阅读",
+  "Both change any time in Settings.": "两项都可以随时在设置中更改。",
+  "Simple words": "简单用语",
+  "On for you: the app uses everyday words instead of technical ones, like “trained look” for LoRA.": "已为你开启：应用使用日常用语而不是术语，例如用“训练外观”代替 LoRA。",
+  "Higher contrast text": "高对比度文字",
+  "Grey text turns close to white. Settings → Accessibility also has bigger text and less motion.": "灰色文字会变得更接近白色。设置 → 无障碍 里还有更大字体和减少动态效果。",
+  "When a render is ready": "渲染完成时",
+  "How IV Studio tells you a shot or picture is done. Settings → Accessibility changes it any time.": "IV Studio 如何通知你镜头或图片已完成。可随时在 设置 → 无障碍 中更改。",
+  "A drop lands in the corner; click it and a crate bursts open to show what you made.": "角落会落下一个提示；点击后箱子打开，展示你的作品。",
+  "Check my PC →": "检查我的电脑 →",
+  "Checking your PC": "正在检查你的电脑",
+  "Nothing leaves this computer": "不会离开这台电脑",
+  "Reading your PC": "正在读取你的电脑",
+  "Graphics card, memory, processor, drives and what’s installed.": "显卡、内存、处理器、硬盘和已安装的内容。",
+  "Graphics card": "显卡",
+  "Memory": "内存",
+  "Processor": "处理器",
+  "Drives": "硬盘",
+  "Description writers": "描述撰写器",
+  "While it looks: what IV Studio does": "检查期间：IV Studio 能做什么",
+  "Write an idea, try a few takes, pick one and finish it at full size.": "写下想法，试几个版本，选一个并完成全尺寸成片。",
+  "Characters and voices": "角色与声音",
+  "Your own cast, with faces, voices and trained looks.": "你自己的演员阵容，拥有面孔、声音和训练外观。",
+  "Films and edits": "影片与剪辑",
+  "Short films from a script, cut together in the editor.": "根据剧本制作短片，在剪辑器中拼接成片。",
+  "On your PC or in the cloud": "在本机或云端",
+  "Free on your own graphics card, or rented by the minute.": "使用自己的显卡免费运行，或按分钟租用云端。",
+  "Verdict": "结论",
+  "This PC can make shots, a little smaller": "这台电脑可以制作镜头，尺寸稍小",
+  "Shots, pictures, music and voices all run here. Keep finals at 1 to 1.5 MP; use the cloud for the biggest jobs.": "镜头、图片、音乐和声音都可以在本机运行。成片保持在 1–1.5 MP；最大的任务使用云端。",
+  "What you can make on this PC: Most things here; the biggest videos are slower.": "本机可制作的内容：大部分都可以，最大的视频会慢一些。",
+  "Where things render: Here, with the cloud for the biggest videos. The next step lets you change it.": "渲染位置：本机，最大的视频使用云端。下一步可以更改。",
+  "Show the details": "显示详情",
+  "Voices are a one-time 12 GB setup on Audio > Voices.": "声音是一次性的 12GB 安装，位于 音频 > 声音。",
+  "Your way of working": "你的工作方式",
+  "Where things render, and the defaults": "在哪里渲染，以及默认设置",
+  "Pick one; switch any time on the Cloud page.": "选择一种；随时可以在云端页面切换。",
+  "Everything renders on your graphics card. Free, private, as fast as your card.": "所有内容都在你的显卡上渲染。免费、私密，速度取决于显卡。",
+  "Recommended": "推荐",
+  "Both": "两者",
+  "Pictures, music and voices here; the heaviest video in the cloud when you need it.": "图片、音乐和声音在本机；最重的视频需要时使用云端。",
+  "The cloud": "云端",
+  "Video renders on RunPod, Modal or Comfy Cloud, billed by the minute or per run.": "视频在 RunPod、Modal 或 Comfy Cloud 上渲染，按分钟或按次计费。",
+  "Add a helper (optional)": "添加助手（可选）",
+  "Claude and ChatGPT are AI helpers you sign in to with your own plan. With one, you can ask for a video in plain words and it does the steps for you. Not sure? Skip it; everything works without.": "Claude 和 ChatGPT 是 AI 助手，使用你自己的套餐登录。有了助手，你可以用日常语言要求制作视频，它会替你完成步骤。不确定？跳过即可；没有助手也能正常使用。",
+  "Not on this PC": "本机未安装",
+  "Install Claude": "安装 Claude",
+  "Needs a paid Claude plan (Pro, Max, Team or Enterprise). Installs in a minute or two, no admin needed, and keeps itself up to date.": "需要付费 Claude 套餐（Pro、Max、Team 或 Enterprise）。一两分钟即可安装，无需管理员权限，并会自动更新。",
+  "Needs a ChatGPT plan. Installs in a minute or two, no admin needed, and keeps itself up to date.": "需要 ChatGPT 套餐。一两分钟即可安装，无需管理员权限，并会自动更新。",
+  "Don’t use either? That’s fine: skip this. The Local writer works without them, and you can add them any time in Settings → Agents.": "两个都不用？没关系，跳过即可。本地撰写器无需它们也能工作，随时可以在 设置 → 代理 中添加。",
+  "Defaults for your shots": "你的镜头默认设置",
+  "IV Studio picked these to suit this PC. Open this only if you want to change them.": "IV Studio 已根据这台电脑选好这些设置。只有在想更改时才展开。",
+  "Change": "更改",
+  "Where finished videos go": "完成视频的保存位置",
+  "Films and edits you export, and cloud renders brought to this PC. Change it any time in Settings → Folders.": "你导出的影片和剪辑，以及从云端带回本机的渲染。随时可以在 设置 → 文件夹 中更改。",
+  "Renders made on this PC are kept in ComfyUI’s own output folder, on the drive ComfyUI is on (D:).": "本机渲染保存在 ComfyUI 自己的输出文件夹中，位于 ComfyUI 所在的磁盘（D:）。",
+  "What to download": "要下载什么",
+  "Models go into ComfyUI’s own folders": "模型会放入 ComfyUI 自己的文件夹",
+  "IV Studio picked what you need. Press the button and it downloads in the background while you start.": "IV Studio 已选好你需要的内容。点击按钮后会在后台下载，你可以同时开始使用。",
+  "See or change the list": "查看或更改列表",
+  "You’re set": "一切就绪",
+  "Change any of this later in Settings": "之后可以在设置中更改任何一项",
+  "Here’s your setup": "你的配置",
+  "Applied when you leave this page.": "离开此页面时应用。",
+  "Renders": "渲染",
+  "Finals": "成片",
+  "Description writer": "描述撰写器",
+  "Not started": "未开始",
+  "Set up the cloud first (one sign-in), then make your first shot.": "先配置云端（一次登录），然后制作你的第一个镜头。",
+  "The IV newsletter": "IV 通讯",
+  "Optional. One email a week, only if you join.": "可选。每周一封邮件，只有你加入才会收到。",
+  "One email a week from Matt: what's new in the IV apps, how things are made, and free tools.": "Matt 每周一封邮件：IV 应用的新功能、制作方法和免费工具。",
+  "Your email": "你的邮箱",
+  "Kit, our email service, sends you a confirm email first. Nothing arrives until you click it. Unsubscribe any time. This app doesn't keep your address.": "我们的邮件服务 Kit 会先发送确认邮件。点击确认前不会收到其他邮件。可随时退订。本应用不会保存你的邮箱地址。",
+  "Not now": "暂不",
+  "Before you start": "开始之前",
+  "The tour, H3’s rules and one question.": "导览、H3 规则和一个问题。",
+  "New here? Take the tour": "第一次来？参加导览",
+  "Two minutes, page by page, ending on the How it works button every page has. End it any time.": "两分钟，逐页介绍，最后会说明每个页面都有的“工作原理”按钮。可随时结束。",
+  "Take the tour →": "开始导览 →",
+  "The rules for MiniMax H3": "MiniMax H3 的规则",
+  "Shots are made with MiniMax H3. Before the first one, read its rules (real people only with consent, nothing involving minors, say it’s AI when you post it) and agree once.": "镜头由 MiniMax H3 制作。首次使用前，请阅读其规则（真人需经同意、不得涉及未成年人、发布时说明是 AI 生成）并同意一次。",
+  "Read and agree →": "阅读并同意 →",
+  "Help improve IV Studio?": "帮助改进 IV Studio？",
+  "Let IV Studio count, anonymously, when it’s opened and when a render starts and finishes. It tells us whether people get to a first render. Never your descriptions, pictures, videos, file or folder names, keys, accounts or anything about you. Exactly what’s counted": "允许 IV Studio 匿名统计打开时间以及渲染开始和结束。我们只想知道用户是否能完成第一次渲染。绝不会收集你的描述、图片、视频、文件或文件夹名称、密钥、账户或任何与你有关的信息。具体统计内容",
+  "No thanks": "不用了",
+  "Done ×": "完成 ×",
+  "Name your agent": "给你的代理起名",
+
+  // 页面标题、步骤标题、按钮和占位文字
+  "Check my PC": "检查我的电脑",
+  "Not checked yet": "尚未检查",
+  "What this computer can do, and the defaults that suit it.": "这台电脑能做什么，以及适合它的默认设置。",
+  "A one-minute look at your graphics card, memory and drives, then the settings that suit them.": "用一分钟检查显卡、内存和硬盘，然后给出适合的设置。",
+  "What to make": "要制作什么",
+  "The model": "模型",
+  "Your picture": "你的图片",
+  "Generate": "生成",
+  "Size": "尺寸",
+  "Makes": "生成",
+  "Not set up": "未配置",
+  "Makes + edits": "生成 + 编辑",
+  "Tools": "工具",
+  "Make pictures from a prompt.": "根据提示词生成图片。",
+  "Change a picture with an instruction. Only models that can edit.": "根据指令修改图片。仅支持编辑的模型可用。",
+  "Inpaint, relight, remove the background, upscale, depth map.": "局部重绘、重新打光、去背景、放大、深度图。",
+  "A new picture from words, a picture you have changed by an instruction, or a one-step fix.": "根据文字生成新图片、按指令修改现有图片，或做一步式修复。",
+  "Your image models in ComfyUI, ChatGPT on your own ChatGPT plan, and fala.ai’s models on your fal.ai key. Each has its own look.": "ComfyUI 中的图片模型、你自己 ChatGPT 套餐里的 ChatGPT，以及使用 fal.ai 密钥的 fal.ai 模型。每种模型都有自己的风格。",
+  "Describe the music: genre, mood, instruments…": "描述音乐：风格、情绪、乐器……",
+  "Describe the music: genre, mood, instruments...": "描述音乐：风格、情绪、乐器……",
+  "Makes · edits": "生成 · 编辑",
+  "Edits": "编辑",
+  "Songs and scores, made on this PC.": "在本机制作的歌曲和配乐。",
+  "Describe the music, add lyrics or keep it instrumental, or remix a song you already have. Use it under an edit or as the song a character sings in a shot. Every song is kept here.": "描述音乐，添加歌词或保持纯音乐，也可以重混你已有的歌曲。可以放在剪辑下作为配乐，或作为角色在镜头中演唱的歌曲。所有歌曲都会保存在这里。",
+  "Tools for what comes after a render.": "渲染之后的工具。",
+  "Each one works with your IV Studio renders and characters, and agents can use them through IV Studio's MCP.": "每个工具都配合你的 IV Studio 渲染和角色使用，代理也可以通过 IV Studio 的 MCP 调用它们。",
+  "Swap who is in the shot, or change the scene": "替换镜头中的人物，或改变场景",
+  "Several shots, one continuous take": "多个镜头，一次连续拍摄",
+  "A website, made into a film": "把一个网站变成影片",
+  "ComfyUI ready": "ComfyUI 就绪"
 }
 
 // 动态文字：版本号、数量、带名称的按钮等。
@@ -617,7 +789,17 @@ const RULES = [
   [/^VOICE OF (.+)$/i, '$1 的声音'],
   [/^LORA MISSING (.+)$/i, '缺少 LoRA：$1'],
   [/^THE SOUND (.+)$/i, '声音 $1'],
-  [/^LYRICS (.+)$/i, '歌词 $1']
+  [/^LYRICS (.+)$/i, '歌词 $1'],
+  [/^Step (\d+) of (\d+)$/i, '第 $1 步，共 $2 步'],
+  [/^Step (\d+) of (\d+) · Page (\d+) of (\d+)$/i, '第 $1 步，共 $2 步 · 第 $3 页，共 $4 页'],
+  [/^(\d+) downloads?, ([\d.]+) (GB|TB) in all\. You can keep using IV Studio while they come in\.$/i, '$1 个下载，共 $2 $3。下载期间可以继续使用 IV Studio。'],
+  [/^Download ([\d.]+ (?:GB|TB))$/i, '下载 $1'],
+  [/^([\d.]+) (GB|TB) selected · ([\d.]+) (GB|TB) free on (.+)$/i, '已选择 $1 $2 · $3 $4 可用（$5）'],
+  [/^([\d.]+) (GB|TB) free$/i, '$1 $2 可用'],
+  [/^([\d.]+) (GB|TB) selected$/i, '已选择 $1 $2'],
+  [/^Make (\d+) pictures?$/i, '生成 $1 张图片'],
+  [/^(\d+) · seed random$/i, '$1 · 随机种子'],
+  [/^Not set up\b/i, '未配置']
 ]
 
 const clean = (s) => s.replace(/\s+/g, ' ').trim()
@@ -634,13 +816,16 @@ function translateValue(raw) {
 // 只在这些元素里替换文字：按钮、链接、标题、表单标签、表头、菜单项、选项卡，以及界面里常见的
 // label/name/tab/btn 等类名。正文说明和用户内容不在其中。
 const HOSTS = [
-  'button', 'a', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'label', 'th', 'dt', 'option', 'summary', 'legend', 'nav',
+  'button', 'a', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'p', 'label', 'th', 'dt', 'dd', 'strong', 'option', 'summary', 'legend', 'nav',
   '[role="tab"]', '[role="menuitem"]', '[role="option"]', '[role="button"]', '[role="radio"]', '[role="checkbox"]',
   '[class*="label"]', '[class*="kicker"]', '[class*="tab"]', '[class*="btn"]', '[class*="chip"]', '[class*="pill"]',
   '[class*="nav-"]', '[class*="workflow-name"]', '[class*="family-name"]', '[class*="engine-name"]',
-  '[class*="stage-title"]', '[class*="section-title"]'
+  '[class*="stage-title"]', '[class*="section-title"]', '[class*="empty"]', '[class*="queue"]', '[class*="state"]',
+  '[class*="set-"]', '[class*="shot-card"]', '[class*="tag"]', '[class*="lede"]', '[class*="badge"]', '[class*="engine"]',
+  '.welcome', '.welcome-panel'
 ].join(',')
 const SKIP = 'script, style, textarea, input, code, pre, [contenteditable="true"], .chat, .message, .prompt, .lyrics, .script'
+const SKIP_ATTR = 'script, style, code, pre, [contenteditable="true"]'
 const ATTRS = ['title', 'aria-label', 'placeholder', 'alt']
 
 function translateText(node) {
@@ -659,7 +844,7 @@ function translateText(node) {
 function translateAttrs(root) {
   if (!root.querySelectorAll) return
   for (const el of root.querySelectorAll('[title],[aria-label],[placeholder],[alt]')) {
-    if (el.closest(SKIP)) continue
+    if (el.closest(SKIP_ATTR)) continue
     for (const a of ATTRS) {
       const v = el.getAttribute(a)
       if (!v) continue
@@ -677,6 +862,15 @@ function sweep() {
   const nodes = []
   for (let n = walker.nextNode(); n; n = walker.nextNode()) nodes.push(n)
   for (const n of nodes) translateText(n)
+  // Some labels are split across text nodes ("Step " + "4" + " of 6"). If a leaf element's whole text matches a
+  // phrase or rule, replace the element's text as a whole. Elements with child elements (icons, links) are left alone.
+  for (const el of document.querySelectorAll(HOSTS)) {
+    if (el.children.length) continue
+    const key = el.textContent
+    if (!key || !/[A-Za-z]/.test(key)) continue
+    const zh = translateValue(key)
+    if (zh && zh !== clean(key)) el.textContent = zh
+  }
   translateAttrs(document)
 }
 function schedule() {

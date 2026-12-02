@@ -14,7 +14,8 @@ The upstream MIT license and copyright notice apply to the original code. The mo
 1. **Chinese interface layer**
    - Added `src/renderer/src/zh.js`.
    - Imported it in `src/renderer/src/main.jsx`.
-   - It translates buttons, menus, labels, headings and common tooltips at runtime. Long help text, user content and code are not translated.
+   - It translates buttons, menus, labels, headings, common tooltips and the first-run Welcome wizard at runtime. Long help text, user content and code are not translated.
+   - The Welcome wizard footer and Back/Next buttons were also translated in `src/renderer/src/components/Welcome.jsx` to avoid React re-rendering the dynamic counters.
 
 2. **Independent application identity**
    - `package.json`: product name changed to `IV Studio CN`, package name to `iv-studio-cn`, appId to `ai.infinitevariance.studio.cn`.
@@ -32,6 +33,7 @@ The upstream MIT license and copyright notice apply to the original code. The mo
 5. **Documentation**
    - Added this file and a Chinese `README.md`.
    - Preserved the upstream English README as `README.upstream.md`.
+   - Added side-by-side original/Chinese screenshots under `docs/screenshots/` (captured with clean data directories, no personal projects or characters).
 
 ## Third-party models and components
 
